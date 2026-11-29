@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>WreckWorks — Physics Sandbox</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <div class="brand">
+    <h1>WreckWorks</h1>
+    <span class="tagline">Build it. Break it. Build it better.</span>
+  </div>
+  <div class="hud">
+    <span id="score" class="pill">Score 0</span>
+    <span id="parts" class="pill">0 parts</span>
+  </div>
+</header>
+
+<nav id="sceneBar" class="bar" aria-label="Scenes"></nav>
+
+<div id="toolbar">
+  <div class="group">
+    <span class="label">Tools</span>
+    <div id="toolBar" class="bar"></div>
+  </div>
+  <div class="group">
+    <span class="label">Material</span>
+    <div id="matBar" class="bar"></div>
+  </div>
+  <div class="group sliders">
+    <label>Gravity <input id="gravity" type="range" min="0.2" max="2" step="0.05" value="1"> <span id="gravityVal">1.00×</span></label>
+    <label>Wind <input id="wind" type="range" min="-1" max="1" step="0.1" value="0"> <span id="windVal">0.0</span></label>
+    <label>Size <span id="sizeVal">100%</span> <span class="hint">scroll wheel</span></label>
+  </div>
+  <div class="group">
+    <button id="pauseBtn">⏸ Pause</button>
+    <button id="resetBtn">↺ Reset scene</button>
+    <button id="clearBtn">✕ Clear parts</button>
+    <button id="muteBtn">🔊 Sound</button>
+  </div>
+</div>
+
+<main>
+  <canvas id="yard" width="1280" height="720"></canvas>
+</main>
+
+<footer>
+  <span id="status">Free play — build anything, break everything.</span>
+  <span id="toolHint" class="hint"></span>
+  <span class="hint">Keys: 1–7 tools · Space pause · G gravity · C clear · R reset · M mute · Drag to grab &amp; fling · Scroll = size</span>
+</footer>
+
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
